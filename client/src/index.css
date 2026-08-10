@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-ink-950 text-mist-100 font-body antialiased;
+  background-image: radial-gradient(circle at 50% 0%, rgba(78, 225, 176, 0.08), transparent 55%);
+}
+
+::selection {
+  background: rgba(78, 225, 176, 0.3);
+}
+
+.card {
+  @apply bg-ink-900/80 border border-ink-700 rounded-2xl backdrop-blur-sm;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-voice text-ink-950 font-display font-semibold px-6 py-3 transition hover:bg-voice-glow hover:shadow-glow disabled:opacity-40 disabled:pointer-events-none;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink-600 text-mist-100 font-display font-medium px-6 py-3 transition hover:border-voice hover:text-voice;
+}
+
+.label-eyebrow {
+  @apply text-xs uppercase tracking-[0.2em] text-mist-400 font-mono;
+}
